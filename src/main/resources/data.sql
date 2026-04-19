@@ -1,0 +1,10 @@
+INSERT INTO users (id, name, location) VALUES (1, 'Arjun', 'Kerala');
+INSERT INTO users (id, name, location) VALUES (2, 'Rahul', 'Karnataka');
+INSERT INTO users (id, name, location) VALUES (3, 'Sneha', 'Tamil Nadu');
+INSERT INTO users (id, name, location) VALUES (4, 'Aisha', 'Hyderabad');
+INSERT INTO users (id, name, location) VALUES (5, 'Vikram', 'Delhi');
+INSERT INTO users (id, name, location) VALUES (6, 'Neha', 'Mumbai');
+INSERT INTO users (id, name, location) VALUES (7, 'Kiran', 'Pune');
+INSERT INTO users (id, name, location) VALUES (8, 'Meera', 'Kochi');
+INSERT INTO users (id, name, location) VALUES (9, 'Rohit', 'Bangalore');
+INSERT INTO users (id, name, location) VALUES (10, 'Anjali', 'Chennai');
